@@ -1,0 +1,105 @@
+{
+  "app": { "name": "Athena" },
+  "modules": {
+    "tasks":    { "label": "Tasks" },
+    "chat":     { "label": "Chat" },
+    "models":   { "label": "Models" },
+    "settings": { "label": "Settings" }
+  },
+  "tasks": {
+    "title": "Tasks",
+    "create": "Create Task",
+    "empty": "No tasks found.",
+    "edit": "Edit",
+    "ai_advice": "Ask AI for Advice",
+    "ai_regenerate": "Regenerate",
+    "ai_loading": "AI is thinking …",
+    "delete_confirm": "Really delete this task?",
+    "show_done": "Show done",
+    "status": {
+      "open": "Open",
+      "in_progress": "In Progress",
+      "done": "Done"
+    },
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "critical": "Critical"
+    },
+    "filter": {
+      "all": "All",
+      "due_all": "Any",
+      "due_overdue": "Overdue",
+      "due_today": "Today",
+      "due_this_week": "This week"
+    },
+    "sort": {
+      "due_date": "Due date",
+      "priority": "Priority",
+      "created_at": "Created"
+    },
+    "form": {
+      "create": "Create Task",
+      "edit": "Edit Task",
+      "title": "Title",
+      "description": "Description (optional)",
+      "priority": "Priority",
+      "due_date": "Due date (optional)",
+      "status": "Status"
+    }
+  },
+  "chat": {
+    "title": "Chat",
+    "new_conversation": "New Conversation",
+    "conversations": "Conversations",
+    "placeholder": "Type a message …",
+    "no_model_placeholder": "No model active",
+    "empty_state": "Start a new conversation.",
+    "start_hint": "Send a message to begin …",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "abort": "Abort",
+    "retry": "Retry",
+    "delete_confirm": "Really delete this conversation?",
+    "no_model": "No active model. Please install and activate a model in the Model Registry.",
+    "no_model_action": "Go to Model Registry"
+  },
+  "models": {
+    "title": "Models",
+    "check_updates": "Check for Updates",
+    "download": "Download",
+    "delete": "Remove",
+    "activate": "Activate",
+    "status": {
+      "not_installed": "Not installed",
+      "downloading": "Downloading",
+      "paused": "Paused",
+      "installed": "Installed",
+      "update_available": "Update available",
+      "active": "Active"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "hf_token": "Hugging Face Token",
+    "proxy": "Proxy Settings",
+    "system_prompt": "Default System Prompt"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "send": "Send",
+    "loading": "Loading …",
+    "error": "Error"
+  },
+  "onboarding": {
+    "step_language": "Choose Language",
+    "step_model": "Choose Model",
+    "step_download": "Download Model",
+    "step_ready": "Athena is ready"
+  }
+}

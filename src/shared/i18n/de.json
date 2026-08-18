@@ -1,0 +1,105 @@
+{
+  "app": { "name": "Athena" },
+  "modules": {
+    "tasks":    { "label": "Aufgaben" },
+    "chat":     { "label": "Chat" },
+    "models":   { "label": "Modelle" },
+    "settings": { "label": "Einstellg." }
+  },
+  "tasks": {
+    "title": "Aufgaben",
+    "create": "Aufgabe erstellen",
+    "empty": "Keine Aufgaben vorhanden.",
+    "edit": "Bearbeiten",
+    "ai_advice": "KI-Ratschlag anfragen",
+    "ai_regenerate": "Neu generieren",
+    "ai_loading": "KI denkt nach …",
+    "delete_confirm": "Aufgabe wirklich löschen?",
+    "show_done": "Erledigte anzeigen",
+    "status": {
+      "open": "Offen",
+      "in_progress": "In Bearbeitung",
+      "done": "Erledigt"
+    },
+    "priority": {
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch",
+      "critical": "Kritisch"
+    },
+    "filter": {
+      "all": "Alle",
+      "due_all": "Beliebig",
+      "due_overdue": "Überfällig",
+      "due_today": "Heute",
+      "due_this_week": "Diese Woche"
+    },
+    "sort": {
+      "due_date": "Fälligkeitsdatum",
+      "priority": "Priorität",
+      "created_at": "Erstellt am"
+    },
+    "form": {
+      "create": "Aufgabe erstellen",
+      "edit": "Aufgabe bearbeiten",
+      "title": "Titel",
+      "description": "Beschreibung (optional)",
+      "priority": "Priorität",
+      "due_date": "Fälligkeitsdatum (optional)",
+      "status": "Status"
+    }
+  },
+  "chat": {
+    "title": "Chat",
+    "new_conversation": "Neues Gespräch",
+    "conversations": "Gespräche",
+    "placeholder": "Nachricht eingeben …",
+    "no_model_placeholder": "Kein Modell aktiv",
+    "empty_state": "Starte ein neues Gespräch.",
+    "start_hint": "Schreib eine Nachricht …",
+    "copy": "Kopieren",
+    "copied": "Kopiert!",
+    "abort": "Abbrechen",
+    "retry": "Erneut versuchen",
+    "delete_confirm": "Gespräch wirklich löschen?",
+    "no_model": "Kein aktives Modell. Bitte installiere und aktiviere ein Modell in der Modell-Registry.",
+    "no_model_action": "Zur Modell-Registry"
+  },
+  "models": {
+    "title": "Modelle",
+    "check_updates": "Auf Updates prüfen",
+    "download": "Herunterladen",
+    "delete": "Entfernen",
+    "activate": "Aktivieren",
+    "status": {
+      "not_installed": "Nicht installiert",
+      "downloading": "Wird heruntergeladen",
+      "paused": "Pausiert",
+      "installed": "Installiert",
+      "update_available": "Update verfügbar",
+      "active": "Aktiv"
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "hf_token": "Hugging Face Token",
+    "proxy": "Proxy-Einstellungen",
+    "system_prompt": "Standard-System-Prompt"
+  },
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "confirm": "Bestätigen",
+    "send": "Senden",
+    "loading": "Laden …",
+    "error": "Fehler"
+  },
+  "onboarding": {
+    "step_language": "Sprache wählen",
+    "step_model": "Modell auswählen",
+    "step_download": "Modell herunterladen",
+    "step_ready": "Athena ist bereit"
+  }
+}

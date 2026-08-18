@@ -1,0 +1,53 @@
+{
+  "manifestVersion": "0.1.0",
+  "generatedAt": "2026-06-16T00:00:00Z",
+  "minimumAppVersion": "0.1.0",
+  "models": [
+    {
+      "id": "mistral-7b-instruct-v03-q4_k_m",
+      "family": "mistral",
+      "displayName": "Mistral 7B Instruct v0.3 (Q4_K_M)",
+      "description": "Kompaktes Instruktionsmodell. Gut für Deutsch und Englisch. CPU-tauglich.",
+      "modelVersion": "0.3.0",
+      "format": "gguf",
+      "quantization": "Q4_K_M",
+      "sizeBytes": 4368438272,
+      "source": {
+        "type": "huggingface",
+        "repo": "TheBloke/Mistral-7B-Instruct-v0.3-GGUF",
+        "filename": "mistral-7b-instruct-v0.3.Q4_K_M.gguf",
+        "requiresAuth": false
+      },
+      "sha256": "PLACEHOLDER_SHA256",
+      "minRamBytes": 6442450944,
+      "recommendedForCpuOnly": true,
+      "languages": ["de", "en", "fr"],
+      "tags": ["chat", "instruct", "general"],
+      "ollamaTag": "mistral:7b-instruct-v0.3-q4_K_M",
+      "deprecated": false
+    },
+    {
+      "id": "phi4-mini-instruct-q4_k_m",
+      "family": "phi",
+      "displayName": "Phi-4 Mini Instruct (Q4_K_M)",
+      "description": "Microsofts kompaktes Phi-4-Modell. Sehr ressourcenschonend, auch auf 8 GB RAM.",
+      "modelVersion": "4.0.0",
+      "format": "gguf",
+      "quantization": "Q4_K_M",
+      "sizeBytes": 2500000000,
+      "source": {
+        "type": "huggingface",
+        "repo": "microsoft/Phi-4-mini-instruct-gguf",
+        "filename": "Phi-4-mini-instruct-Q4_K_M.gguf",
+        "requiresAuth": false
+      },
+      "sha256": "PLACEHOLDER_SHA256",
+      "minRamBytes": 4294967296,
+      "recommendedForCpuOnly": true,
+      "languages": ["de", "en"],
+      "tags": ["chat", "instruct", "compact"],
+      "ollamaTag": "phi4-mini:instruct-q4_K_M",
+      "deprecated": false
+    }
+  ]
+}

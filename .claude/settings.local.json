@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:openai.com)",
+      "PowerShell(npm *)",
+      "Bash(npm --version)",
+      "Bash(rustc --version)",
+      "Bash(cargo --version)",
+      "Read(//c/Users/martin.koster/AppData/Roaming/**)",
+      "Read(//c/Users/martin.koster/AppData/Local/Programs/**)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Users/martin.koster/.cargo/**)",
+      "Bash(winget --version)",
+      "Bash(npm run *)",
+      "Read(//c/Strawberry/perl/bin/**)",
+      "Read(//c/StrawberryPerl/perl/bin/**)",
+      "Bash(find /c -name \"perl.exe\" -path \"*/Strawberry*\")",
+      "PowerShell(Get-Command *)",
+      "Bash(npx tsc *)",
+      "Bash(npx vite *)",
+      "Bash(npx tauri *)",
+      "Bash(cargo check *)",
+      "Bash(npx vitest *)"
+    ]
+  }
+}
